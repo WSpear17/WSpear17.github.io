@@ -8,6 +8,7 @@ author:
   - name: Luke Anet
     url: https://lanet-11.github.io
   - name: Brandon Bright
+    url:
 date: "2026-11-13" 
 categories: [analysis, excel, powerpoint, presentation, design]
 description: "A 26 season analysis of deeper nfl analytics"
