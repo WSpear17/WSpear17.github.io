@@ -2,9 +2,9 @@
 title: "Resume"
 ---
 
-[Download my resume (PDF)](WRSResume.pdf)
+[Download my resume (PDF)](12-24-2026_resume.pdf)
 
-<iframe width="100%" height="1040" src="WRSResume.pdf" title="Watson Spear resume">
+<iframe width="100%" height="1040" src="12-24-2026_resume.pdf" title="Watson Spear resume">
 
 </iframe>
 
