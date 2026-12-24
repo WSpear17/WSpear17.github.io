@@ -11,27 +11,55 @@
     "href": "Projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Welcome To My Blog\n\n\n\n\n\n\nTristan O’Malley\n\n\nSep 28, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\nHarlow Malloc\n\n\nOct 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nBeyond the Box Score\n\n\nA 26 season analysis of deeper nfl analytics\n\n\n\nWatson Spear, Carson Hinz, Luke Anet, Brandon Bright\n\n\nNov 13, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "Beyond the Box Score\n\n\nA 27-season analysis of deeper NFL analytics\n\n\n\nWatson Spear, Carson Hinz, Luke Anet, Brandon Bright\n\n\nNov 13, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "posts/post-with-code/index.html",
-    "href": "posts/post-with-code/index.html",
-    "title": "Post With Code",
+    "objectID": "Resume.html",
+    "href": "Resume.html",
+    "title": "Resume",
     "section": "",
-    "text": "This is a post with executable code.\n\n1 + 1\n\n[1] 2"
+    "text": "Download my resume (PDF)"
   },
   {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome To My Blog",
-    "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
-  },
-  {
-    "objectID": "posts/Data Visualization/dataVisualization.html",
-    "href": "posts/Data Visualization/dataVisualization.html",
+    "objectID": "posts/Data Visualization/dataVisualization.html#key-findings",
+    "href": "posts/Data Visualization/dataVisualization.html#key-findings",
     "title": "Beyond the Box Score",
+    "section": "Key findings",
+    "text": "Key findings\n\nAcross 7,182 games from 1999 to 2025, home teams won by an average of 2.39 points.\nHome field advantage nearly disappeared in 2019 (0.09 points) and 2020 (0.17 points), then partly recovered.\nThe average over/under fell from 43.1 points in calm games to 40.8 points when winds were above 20 mph."
+  },
+  {
+    "objectID": "posts/Data Visualization/dataVisualization.html#has-home-field-advantage-changed-over-time",
+    "href": "posts/Data Visualization/dataVisualization.html#has-home-field-advantage-changed-over-time",
+    "title": "Beyond the Box Score",
+    "section": "Has home field advantage changed over time?",
+    "text": "Has home field advantage changed over time?\nWe chose this question because this is one of the most known edges in sports, but does it still matter as much as it used to. We saw a significant drop off in average home win margin in the 2019 and 2020 seasons. Stadiums being empty from COVID may help explain 2020, but the drop started in 2019, before the pandemic. For each season from 1999 to 2025, we used COUNTIFS to count the games played and AVERAGEIFS to find the average home margin of victory. We used a time series line chart because it clearly shows change from season to season. We added a dashed line marking the 2.39-point average and labeled the 2019 low point."
+  },
+  {
+    "objectID": "posts/Data Visualization/dataVisualization.html#which-teams-are-most-favored-when-playing-at-home",
+    "href": "posts/Data Visualization/dataVisualization.html#which-teams-are-most-favored-when-playing-at-home",
+    "title": "Beyond the Box Score",
+    "section": "Which teams are most favored when playing at home?",
+    "text": "Which teams are most favored when playing at home?\nA lot of stadiums are notorious for being hard to play. We wanted to see which teams oddsmakers actually expect to win at home. For each team, we used COUNTIFS to count home games and AVERAGEIFS to find the team’s average point spread at home. The New England Patriots were the most favored at home and the Browns, Raiders, Cardinals, and Jets were underdogs at home on average. We used a horizontal bar chart to visualize this. It is sorted from highest to lowest, highlighted the top."
+  },
+  {
+    "objectID": "posts/Data Visualization/dataVisualization.html#how-cold-or-hot-are-nfl-games",
+    "href": "posts/Data Visualization/dataVisualization.html#how-cold-or-hot-are-nfl-games",
+    "title": "Beyond the Box Score",
+    "section": "How cold or hot are NFL games?",
+    "text": "How cold or hot are NFL games?\nThe NFL season starts in August and ends in February. They play in cities from Minneapolis to Dallas and New York to L.A. So we wanted to know what conditions a typical game is actually played in. We created 10°F temperature bins from −10°F to 110°F and used COUNTIFS to count how many games were in each bin. We chose a histogram because it shows the shape of the entire temperature distribution rather than just one average."
+  },
+  {
+    "objectID": "posts/Data Visualization/dataVisualization.html#do-oddsmakers-expect-fewer-points-when-it-is-windy",
+    "href": "posts/Data Visualization/dataVisualization.html#do-oddsmakers-expect-fewer-points-when-it-is-windy",
+    "title": "Beyond the Box Score",
+    "section": "Do oddsmakers expect fewer points when it is windy?",
+    "text": "Do oddsmakers expect fewer points when it is windy?\nWind affects a lot of different outcomes in a football game. Passing and kicking accuracy becomes much harder so you’d expect the windy days to be lower scoring. The game total over/under lines tell you exactly how much the oddsmakers think the teams are going to score. The line has a slight trend downward but not too much. This may be because of the shift most teams are making to an indoor stadium. To make the pattern clearer, we grouped games into wind ranges and used COUNTIFS and AVERAGEIFS to find the average over/under in each range. We added a linear trendline to show the overall direction, and placed a table of average over/under lines by wind range beside the chart so the small drop is easy to see."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Watson Spear",
     "section": "",
-    "text": "Has home field advantage changed over time? We chose this question because home field advantage is one of the most talked-about edges in football, and we wanted to know whether it still matters as much as it used to, especially after the 2020 season was played mostly in empty stadiums. For each season from 1999 to 2025, we used COUNTIFS to count the games played and AVERAGEIFS to find the average home margin of victory (home score minus away score). Across 7,182 games, home teams won by an average of 2.39 points, but the advantage nearly disappeared in 2019 (0.09 points) and 2020 (0.17 points) before partly recovering to between 1.81 and 2.95 points from 2021 to 2025. We used a time series line chart because it clearly shows change from season to season. We started the y-axis at zero, added a dashed line marking the 2.39-point average, labeled the 2019 low point, and wrote an assertion above the chart that summarizes our conclusion.\n\nWhich teams are most favored when playing at home? Some stadiums are known as tough places to play, and we wanted to see which teams oddsmakers actually expect to win at home. For each team, we used COUNTIFS to count home games and AVERAGEIFS to find the team’s average point spread at home, where a positive number means the home team was favored. After sorting the results, the New England Patriots were the most favored at home by 5.91 points on average, followed by the Green Bay Packers (5.22) and Baltimore Ravens (4.72), while the Browns, Raiders, Cardinals, and Jets were underdogs at home on average. To build the visual, we used a horizontal bar chart sorted from highest to lowest so the most favored team appears at the top, highlighted the Patriots in orange, and added axis titles that explain what the point spread means.\n\nHow cold or hot are NFL games? NFL games are played from September to February in cities from Miami to Green Bay, and cold-weather games get a lot of attention, so we wanted to know what conditions a typical game is actually played in. We created 10°F temperature bins from −10°F to 110°F and used COUNTIFS to count how many games fell into each bin, then divided by the total to find the percentage of games in each range. The average kickoff temperature was 58°F, and about 73% of games were played between 40°F and 80°F, while only about 5% were colder than 30°F. We chose a histogram because it shows the shape of the entire temperature distribution rather than just one average. We removed the gaps between bars to show that temperature is continuous and labeled each temperature range on the x-axis.\n\nDo oddsmakers expect fewer points when it is windy? Wind makes passing and kicking harder, so we expected windy games to be lower scoring, and the over/under line shows exactly how many total points oddsmakers expect. We built a sheet pairing each game’s wind speed with its over/under line and plotted all 5,192 games on a scatter plot. To make the pattern clearer, we grouped games into wind ranges and used COUNTIFS and AVERAGEIFS to find the average over/under in each range. The average line dropped steadily from 43.1 points in calm games (0–5 mph) to 40.8 points when winds were above 20 mph, which shows that oddsmakers do lower their expectations in windy games, but only by about 2 points. We used a scatter plot because both variables are numeric, added a linear trendline to show the overall direction, and placed a table of average over/under lines by wind range beside the chart so the small drop is easy to see."
+    "text": "I’m an Industrial Engineering and Operations Analytics student at the University of Arkansas, graduating in May 2029, with minors in Finance and Engineering Management. I’m interested in using data to improve how operations run.\nSee my latest project, Beyond the Box Score, an Excel analysis of 7,182 NFL games."
   }
 ]

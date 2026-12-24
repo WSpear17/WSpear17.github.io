@@ -7,7 +7,7 @@ website:
   
   navbar:
     left:
-      - text: index.home
+      - text: Home
         href: index.qmd
       - text: Projects
         href: Projects.qmd
